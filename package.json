@@ -68,17 +68,17 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.25.2",
-    "@x402/evm": "~2.5.0",
-    "@x402/fetch": "~2.5.0",
+    "@x402/evm": "~2.35.0",
+    "@x402/fetch": "~2.35.0",
     "express": "^5.2.1",
     "viem": "^2.50.4",
-    "zod": "^3.24.2"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^22.13.10",
     "typescript": "^5.8.2",
-    "vitest": "^3.0.9"
+    "vitest": "^4.1.11"
   },
   "license": "MIT",
   "publishConfig": {
